@@ -1,23 +1,12 @@
 {
-  "last_updated": "2026-12-15T20:58:59.869629",
-  "total_jobs": 46,
+  "last_updated": "2026-12-16T12:56:54.022489",
+  "total_jobs": 36,
   "source_counts": {
-    "linkedin": 30,
-    "himalayas": 15,
+    "linkedin": 19,
+    "himalayas": 16,
     "remoteok": 1
   },
   "jobs": [
-    {
-      "title": "Electrical Engineer (Solar and BESS)",
-      "company": "Samuel Knight Energy & Digital Infrastructure",
-      "location": "Chicago, IL, USA",
-      "posted_date": "2026-12-15",
-      "salary": "",
-      "job_url": "https://www.linkedin.com/jobs/view/4501474450",
-      "search_country": "USA",
-      "is_remote": false,
-      "source": "linkedin"
-    },
     {
       "title": "Electrical Engineer, P.E. - Commercial Solar + Battery Storage",
       "company": "Hart Consulting Group",
@@ -25,17 +14,6 @@
       "posted_date": "2026-12-15",
       "salary": "",
       "job_url": "https://www.linkedin.com/jobs/view/4502707149",
-      "search_country": "USA",
-      "is_remote": false,
-      "source": "linkedin"
-    },
-    {
-      "title": "Lead Engineer - Solar",
-      "company": "Ulteig",
-      "location": "USA",
-      "posted_date": "2026-12-15",
-      "salary": "",
-      "job_url": "https://www.linkedin.com/jobs/view/4502734497",
       "search_country": "USA",
       "is_remote": false,
       "source": "linkedin"
@@ -52,67 +30,34 @@
       "source": "linkedin"
     },
     {
-      "title": "Electrical Engineer \u2013 Power and Renewables",
-      "company": "HDR",
-      "location": "Atlanta, GA, USA",
-      "posted_date": "2026-12-15",
+      "title": "Senior Electrical Designer - Solar PV & Battery Energy Storage Systems",
+      "company": "Timmons Group",
+      "location": "Charlotte, NC, USA",
+      "posted_date": "2026-12-16",
       "salary": "",
-      "job_url": "https://www.linkedin.com/jobs/view/4424007363",
+      "job_url": "https://www.linkedin.com/jobs/view/4494146604",
       "search_country": "USA",
       "is_remote": false,
       "source": "linkedin"
     },
     {
-      "title": "Site Design Engineer - Renewables Solar Focused",
-      "company": "Koch Engineered Solutions",
-      "location": "Katy, TX, USA",
-      "posted_date": "2026-12-15",
+      "title": "Lead Electrical Engineer, BESS",
+      "company": "Westwood Professional Services",
+      "location": "Minnetonka, MN, USA",
+      "posted_date": "2026-12-16",
       "salary": "",
-      "job_url": "https://www.linkedin.com/jobs/view/4476401009",
+      "job_url": "https://www.linkedin.com/jobs/view/4414958243",
       "search_country": "USA",
       "is_remote": false,
       "source": "linkedin"
     },
     {
-      "title": "Project Engineer \u2013 Greentech PV Solutions",
-      "company": "Siemens",
-      "location": "Wendell, NC, USA",
-      "posted_date": "2026-12-15",
+      "title": "Lead Engineer - Solar",
+      "company": "Jobgether",
+      "location": "USA",
+      "posted_date": "2026-12-16",
       "salary": "",
-      "job_url": "https://www.linkedin.com/jobs/view/4501810479",
-      "search_country": "USA",
-      "is_remote": false,
-      "source": "linkedin"
-    },
-    {
-      "title": "Senior/Principal R&D Systems Research and Analysis - Photovoltaic Technologies, Onsite",
-      "company": "CHEManager International",
-      "location": "Albuquerque, NM, USA",
-      "posted_date": "2026-12-15",
-      "salary": "",
-      "job_url": "https://www.linkedin.com/jobs/view/4501820080",
-      "search_country": "USA",
-      "is_remote": false,
-      "source": "linkedin"
-    },
-    {
-      "title": "Solar Performance Engineering Manager - Power Engineering",
-      "company": "Kiewit",
-      "location": "Lenexa, KS, USA",
-      "posted_date": "2026-12-15",
-      "salary": "",
-      "job_url": "https://www.linkedin.com/jobs/view/4468448274",
-      "search_country": "USA",
-      "is_remote": false,
-      "source": "linkedin"
-    },
-    {
-      "title": "Senior Electrical Engineer - Solar",
-      "company": "Burns & McDonnell",
-      "location": "Chicago, IL, USA",
-      "posted_date": "2026-12-15",
-      "salary": "",
-      "job_url": "https://www.linkedin.com/jobs/view/4441384918",
+      "job_url": "https://www.linkedin.com/jobs/view/4501886774",
       "search_country": "USA",
       "is_remote": false,
       "source": "linkedin"
@@ -129,28 +74,6 @@
       "source": "linkedin"
     },
     {
-      "title": "Project Electrical Engineer- Solar & Bess",
-      "company": "Helios Energy",
-      "location": "Bellingham, MA, USA",
-      "posted_date": "2026-12-14",
-      "salary": "",
-      "job_url": "https://www.linkedin.com/jobs/view/4501263384",
-      "search_country": "USA",
-      "is_remote": false,
-      "source": "linkedin"
-    },
-    {
-      "title": "Electrical Engineer - Solar (Multiple Locations)",
-      "company": "Burns & McDonnell",
-      "location": "Houston, TX, USA",
-      "posted_date": "2026-12-15",
-      "salary": "",
-      "job_url": "https://www.linkedin.com/jobs/view/4330505755",
-      "search_country": "USA",
-      "is_remote": false,
-      "source": "linkedin"
-    },
-    {
       "title": "Electrical Engineer - Solar (Multiple Locations)",
       "company": "Burns & McDonnell",
       "location": "Kansas City, MO, USA",
@@ -162,45 +85,23 @@
       "source": "linkedin"
     },
     {
-      "title": "Electrical Engineer (Utility Battery Energy Storage)",
-      "company": "Strategic Staffing Solutions",
-      "location": "Detroit, MI, USA",
+      "title": "Project Engineer \u2013 Greentech PV Solutions",
+      "company": "Siemens",
+      "location": "Wendell, NC, USA",
       "posted_date": "2026-12-15",
       "salary": "",
-      "job_url": "https://www.linkedin.com/jobs/view/4502755103",
+      "job_url": "https://www.linkedin.com/jobs/view/4501810479",
       "search_country": "USA",
       "is_remote": false,
       "source": "linkedin"
     },
     {
-      "title": "Civil Engineer \u2013 Renewable Energy",
-      "company": "Christopher B. Burke Engineering, Ltd.",
-      "location": "Chicago, IL, USA",
+      "title": "Lead Engineer - Solar",
+      "company": "Ulteig",
+      "location": "USA",
       "posted_date": "2026-12-15",
       "salary": "",
-      "job_url": "https://www.linkedin.com/jobs/view/4496206554",
-      "search_country": "USA",
-      "is_remote": false,
-      "source": "linkedin"
-    },
-    {
-      "title": "Solar Project Engineer(Structural/Mechanical)",
-      "company": "United Employment Group, Inc.",
-      "location": "Connecticut, USA",
-      "posted_date": "2026-12-14",
-      "salary": "",
-      "job_url": "https://www.linkedin.com/jobs/view/4500338625",
-      "search_country": "USA",
-      "is_remote": false,
-      "source": "linkedin"
-    },
-    {
-      "title": "Mid-Level Electrical Engineer (Renewables)",
-      "company": "WSP in the U.S.",
-      "location": "Billings, MT, USA",
-      "posted_date": "2026-12-15",
-      "salary": "",
-      "job_url": "https://www.linkedin.com/jobs/view/4450787110",
+      "job_url": "https://www.linkedin.com/jobs/view/4502734497",
       "search_country": "USA",
       "is_remote": false,
       "source": "linkedin"
@@ -217,24 +118,57 @@
       "source": "linkedin"
     },
     {
-      "title": "Senior Engineer, SCADA \u2013 Renewable Energy",
-      "company": "BBA Consultants",
-      "location": "Sept-\u00celes, Quebec, Canada",
+      "title": "Construction Manager Consultant - Utility-Scale BESS",
+      "company": "Artelia",
+      "location": "Mississauga, Ontario, Canada",
       "posted_date": "2026-12-15",
       "salary": "",
-      "job_url": "https://www.linkedin.com/jobs/view/4494168234",
+      "job_url": "https://www.linkedin.com/jobs/view/4502709347",
       "search_country": "Canada",
       "is_remote": false,
       "source": "linkedin"
     },
     {
-      "title": "Senior Engineer, SCADA \u2013 Renewable Energy",
-      "company": "BBA Consultants",
-      "location": "Montreal, Quebec, Canada",
-      "posted_date": "2026-12-15",
+      "title": "Project Engineer - Building - Solar Farm",
+      "company": "Bouygues Construction Australia",
+      "location": "Docklands, Victoria, Australia",
+      "posted_date": "2026-12-16",
       "salary": "",
-      "job_url": "https://www.linkedin.com/jobs/view/4494169219",
-      "search_country": "Canada",
+      "job_url": "https://www.linkedin.com/jobs/view/4501105888",
+      "search_country": "Australia",
+      "is_remote": false,
+      "source": "linkedin"
+    },
+    {
+      "title": "Asset Manager - Renewables",
+      "company": "Phillip Riley",
+      "location": "Sydney, New South Wales, Australia",
+      "posted_date": "2026-12-16",
+      "salary": "",
+      "job_url": "https://www.linkedin.com/jobs/view/4494318245",
+      "search_country": "Australia",
+      "is_remote": false,
+      "source": "linkedin"
+    },
+    {
+      "title": "Project Engineer - Building - Solar Farm 1",
+      "company": "Bouygues Construction Australia",
+      "location": "Docklands, Victoria, Australia",
+      "posted_date": "2026-12-16",
+      "salary": "",
+      "job_url": "https://www.linkedin.com/jobs/view/4501113615",
+      "search_country": "Australia",
+      "is_remote": false,
+      "source": "linkedin"
+    },
+    {
+      "title": "Expert Opportunity - Solar Plant Operations Lead ($125/hr)",
+      "company": "Begun",
+      "location": "Australia",
+      "posted_date": "2026-12-16",
+      "salary": "",
+      "job_url": "https://www.linkedin.com/jobs/view/4494461018",
+      "search_country": "Australia",
       "is_remote": false,
       "source": "linkedin"
     },
@@ -250,17 +184,6 @@
       "source": "linkedin"
     },
     {
-      "title": "Electrical Engineer (BESS)",
-      "company": "Enemix",
-      "location": "Melbourne, Victoria, Australia",
-      "posted_date": "2026-12-15",
-      "salary": "",
-      "job_url": "https://www.linkedin.com/jobs/view/4502624234",
-      "search_country": "Australia",
-      "is_remote": false,
-      "source": "linkedin"
-    },
-    {
       "title": "Project Manager - Renewable Energy",
       "company": "CV Services Group",
       "location": "Hendra, Queensland, Australia",
@@ -268,50 +191,6 @@
       "salary": "",
       "job_url": "https://www.linkedin.com/jobs/view/4477288143",
       "search_country": "Australia",
-      "is_remote": false,
-      "source": "linkedin"
-    },
-    {
-      "title": "Project Manager - Solar & BESS",
-      "company": "Aggreko",
-      "location": "Brisbane, Queensland, Australia",
-      "posted_date": "2026-12-15",
-      "salary": "",
-      "job_url": "https://www.linkedin.com/jobs/view/4502638699",
-      "search_country": "Australia",
-      "is_remote": false,
-      "source": "linkedin"
-    },
-    {
-      "title": "Trade Assistant - Solar and Battery - Zelora",
-      "company": "Intellihub Group",
-      "location": "Sydney, New South Wales, Australia",
-      "posted_date": "2026-12-14",
-      "salary": "",
-      "job_url": "https://www.linkedin.com/jobs/view/4500343878",
-      "search_country": "Australia",
-      "is_remote": false,
-      "source": "linkedin"
-    },
-    {
-      "title": "PEM - PV",
-      "company": "Vrinda Global",
-      "location": "Abu Dhabi Emirate, United Arab Emirates",
-      "posted_date": "2026-12-15",
-      "salary": "",
-      "job_url": "https://www.linkedin.com/jobs/view/4501467356",
-      "search_country": "United Arab Emirates",
-      "is_remote": false,
-      "source": "linkedin"
-    },
-    {
-      "title": "PEM \u2013 BESS (Battery & Substation)",
-      "company": "Vrinda Global",
-      "location": "Abu Dhabi Emirate, United Arab Emirates",
-      "posted_date": "2026-12-15",
-      "salary": "",
-      "job_url": "https://www.linkedin.com/jobs/view/4501473123",
-      "search_country": "United Arab Emirates",
       "is_remote": false,
       "source": "linkedin"
     },
@@ -336,6 +215,17 @@
       "search_country": "Saudi Arabia",
       "is_remote": false,
       "source": "linkedin"
+    },
+    {
+      "title": "Design Engineer II - PV Solar & Storage",
+      "company": "Revamp Engineering, Inc.",
+      "location": "United States",
+      "posted_date": 1797395144,
+      "salary": "USD 99k\u2013116k annual",
+      "job_url": "https://himalayas.app/companies/revamp-engineering-inc/jobs/design-engineer-ii-pv-solar-storage?utm_source=api",
+      "search_country": "USA",
+      "is_remote": true,
+      "source": "himalayas"
     },
     {
       "title": "Senior Manager, PV Energy & Performance Engineering",
@@ -481,23 +371,23 @@
       "source": "himalayas"
     },
     {
+      "title": "Principal Electrical Engineer (Solar Array)",
+      "company": "Airbus US Space & Defense",
+      "location": "United States",
+      "posted_date": 1797378981,
+      "salary": "",
+      "job_url": "https://himalayas.app/companies/airbus-us-space-defense/jobs/principal-electrical-engineer-solar-array?utm_source=api",
+      "search_country": "USA",
+      "is_remote": true,
+      "source": "himalayas"
+    },
+    {
       "title": "Senior Electrical Engineer (Renewable Energy) - REMOTE (Dallas, TX, US)",
       "company": "Bureau Veritas",
       "location": "United States",
       "posted_date": 1797023343,
       "salary": "USD 140k\u2013200k annual",
       "job_url": "https://himalayas.app/companies/bureau-veritas/jobs/senior-electrical-engineer-renewable-energy-remote-dallas-tx-us?utm_source=api",
-      "search_country": "USA",
-      "is_remote": true,
-      "source": "himalayas"
-    },
-    {
-      "title": "Electrical Application Engineer - Renewables",
-      "company": "RavenVolt Inc, An ABM Company",
-      "location": "United States",
-      "posted_date": 1796144293,
-      "salary": "USD 90k\u2013130k annual",
-      "job_url": "https://himalayas.app/companies/ravenvolt-inc-an-abm-company/jobs/electrical-application-engineer-renewables?utm_source=api",
       "search_country": "USA",
       "is_remote": true,
       "source": "himalayas"
